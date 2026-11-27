@@ -5,5 +5,5 @@
 
 ```bash
 pip install PyQt6
-python Планировщик.py
+python task-planner.py
 ```
